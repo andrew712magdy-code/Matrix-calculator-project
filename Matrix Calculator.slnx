@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Matrix Calculator.vcxproj" Id="b58f3154-5697-44c4-b547-c9a64ed69c10" />
+</Solution>
